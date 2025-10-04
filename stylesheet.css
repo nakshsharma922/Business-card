@@ -1,0 +1,22 @@
+.container{
+    border: 1px solid black;
+}
+
+.card > .img > img{
+    width: 150px;
+    border-radius: 50%;
+}
+
+.card {
+    padding: 20px;
+    display: flex;
+    background-color: #ddebf8;
+    border-bottom: 5px solid #d8cbfe;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    border-radius: 20px;
+}
+
+
+
